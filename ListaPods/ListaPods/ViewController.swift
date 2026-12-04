@@ -51,7 +51,8 @@ class ViewController: UIViewController {
                 if let data = value as? [[String: Any]], !data.isEmpty {
                     self.listaData = data.map { item in
                         let autor = item["author"] as? String ?? "Foto"
-                        let imagen = item["download_url"] as? String ?? ""
+                        let id = item["id"] as? String ?? "10"
+                        let imagen = "https://picsum.photos/id/\(id)/400/400"
                         return ["nombre": autor, "image": imagen]
                     }
                 } else {

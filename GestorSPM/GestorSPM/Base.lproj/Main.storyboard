@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="nav-01-000">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="scn-nav-000">
+            <objects>
+                <navigationController id="nav-01-000" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nav-bar-000">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="log-01-000" kind="relationship" relationship="rootViewController" id="seg-root-000"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ph-nav-000" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-200" y="100"/>
+        </scene>
+        <!--Login-->
+        <scene sceneID="scn-log-000">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="log-01-000" customClass="LoginViewController" customModule="GestorSPM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="log-view-000">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Usuario" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="log-user-000">
+                                <rect key="frame" x="24" y="200" width="345" height="44"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="none" autocorrectionType="no" textContentType="username"/>
+                            </textField>
+                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Contraseña" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="log-pass-000">
+                                <rect key="frame" x="24" y="256" width="345" height="44"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="none" autocorrectionType="no" secureTextEntry="YES" textContentType="password"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="log-in-000">
+                                <rect key="frame" x="24" y="312" width="345" height="44"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                <state key="normal" title="Ingresar"/>
+                                <connections>
+                                    <action selector="ingresar:" destination="log-01-000" eventType="touchUpInside" id="act-in-000"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="log-out-000">
+                                <rect key="frame" x="24" y="368" width="345" height="44"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <state key="normal" title="Cerrar sesión"/>
+                                <connections>
+                                    <action selector="cerrarSesion:" destination="log-01-000" eventType="touchUpInside" id="act-out-000"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="log-safe-000"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="log-user-000" firstAttribute="top" secondItem="log-safe-000" secondAttribute="top" constant="100" id="c-log-01"/>
+                            <constraint firstItem="log-user-000" firstAttribute="leading" secondItem="log-safe-000" secondAttribute="leading" constant="24" id="c-log-02"/>
+                            <constraint firstItem="log-safe-000" firstAttribute="trailing" secondItem="log-user-000" secondAttribute="trailing" constant="24" id="c-log-03"/>
+                            <constraint firstItem="log-user-000" firstAttribute="height" constant="44" id="c-log-04"/>
+                            <constraint firstItem="log-pass-000" firstAttribute="top" secondItem="log-user-000" secondAttribute="bottom" constant="12" id="c-log-05"/>
+                            <constraint firstItem="log-pass-000" firstAttribute="leading" secondItem="log-safe-000" secondAttribute="leading" constant="24" id="c-log-06"/>
+                            <constraint firstItem="log-safe-000" firstAttribute="trailing" secondItem="log-pass-000" secondAttribute="trailing" constant="24" id="c-log-07"/>
+                            <constraint firstItem="log-pass-000" firstAttribute="height" constant="44" id="c-log-08"/>
+                            <constraint firstItem="log-in-000" firstAttribute="top" secondItem="log-pass-000" secondAttribute="bottom" constant="12" id="c-log-09"/>
+                            <constraint firstItem="log-in-000" firstAttribute="leading" secondItem="log-safe-000" secondAttribute="leading" constant="24" id="c-log-10"/>
+                            <constraint firstItem="log-safe-000" firstAttribute="trailing" secondItem="log-in-000" secondAttribute="trailing" constant="24" id="c-log-11"/>
+                            <constraint firstItem="log-in-000" firstAttribute="height" constant="44" id="c-log-12"/>
+                            <constraint firstItem="log-out-000" firstAttribute="top" secondItem="log-in-000" secondAttribute="bottom" constant="12" id="c-log-13"/>
+                            <constraint firstItem="log-out-000" firstAttribute="leading" secondItem="log-safe-000" secondAttribute="leading" constant="24" id="c-log-14"/>
+                            <constraint firstItem="log-safe-000" firstAttribute="trailing" secondItem="log-out-000" secondAttribute="trailing" constant="24" id="c-log-15"/>
+                            <constraint firstItem="log-out-000" firstAttribute="height" constant="44" id="c-log-16"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Login" id="log-nav-000"/>
+                    <connections>
+                        <outlet property="usuarioTextField" destination="log-user-000" id="o-log-01"/>
+                        <outlet property="contrasenaTextField" destination="log-pass-000" id="o-log-02"/>
+                        <outlet property="ingresarButton" destination="log-in-000" id="o-log-03"/>
+                        <outlet property="cerrarSesionButton" destination="log-out-000" id="o-log-04"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ph-log-000" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="100" y="100"/>
+        </scene>
+        <!--Tareas-->
+        <scene sceneID="scn-tar-000">
+            <objects>
+                <viewController storyboardIdentifier="TareasViewController" id="tar-01-000" customClass="TareasViewController" customModule="GestorSPM" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="tar-view-000">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="60" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tar-tbl-000">
+                                <rect key="frame" x="0.0" y="103" width="393" height="715"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="cell" id="tar-cel-000">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="60"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="tar-cel-000" id="tar-ccv-000">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="60"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                        </tableViewCellContentView>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="tar-safe-000"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="tar-tbl-000" firstAttribute="top" secondItem="tar-safe-000" secondAttribute="top" id="c-tar-01"/>
+                            <constraint firstItem="tar-tbl-000" firstAttribute="leading" secondItem="tar-safe-000" secondAttribute="leading" id="c-tar-02"/>
+                            <constraint firstItem="tar-safe-000" firstAttribute="trailing" secondItem="tar-tbl-000" secondAttribute="trailing" id="c-tar-03"/>
+                            <constraint firstItem="tar-safe-000" firstAttribute="bottom" secondItem="tar-tbl-000" secondAttribute="bottom" id="c-tar-04"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Tareas" id="tar-nav-000">
+                        <barButtonItem key="leftBarButtonItem" title="Cerrar sesión" id="tar-out-000">
+                            <connections>
+                                <action selector="cerrarSesion:" destination="tar-01-000" id="act-tar-out"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="Agregar" id="tar-add-000">
+                            <connections>
+                                <action selector="agregar:" destination="tar-01-000" id="act-tar-add"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="tableView" destination="tar-tbl-000" id="o-tar-01"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ph-tar-000" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="500" y="100"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

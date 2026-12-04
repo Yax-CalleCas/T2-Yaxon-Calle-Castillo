@@ -42,11 +42,11 @@
                                                 </label>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstItem="img-01-aaa" firstAttribute="leading" secondItem="ccv-01-aaa" secondAttribute="leadingMargin" constant="8" id="c01-imglead"/>
+                                                <constraint firstItem="img-01-aaa" firstAttribute="leading" secondItem="ccv-01-aaa" secondAttribute="leading" constant="24" id="c01-imglead"/>
                                                 <constraint firstItem="img-01-aaa" firstAttribute="centerY" secondItem="ccv-01-aaa" secondAttribute="centerY" id="c02-imgcy"/>
                                                 <constraint firstItem="lbl-01-aaa" firstAttribute="leading" secondItem="img-01-aaa" secondAttribute="trailing" constant="24" id="c03-lbllead"/>
                                                 <constraint firstItem="lbl-01-aaa" firstAttribute="centerY" secondItem="ccv-01-aaa" secondAttribute="centerY" id="c04-lblcy"/>
-                                                <constraint firstItem="ccv-01-aaa" firstAttribute="trailingMargin" secondItem="lbl-01-aaa" secondAttribute="trailing" constant="24" id="c05-lbltrail"/>
+                                                <constraint firstItem="ccv-01-aaa" firstAttribute="trailing" secondItem="lbl-01-aaa" secondAttribute="trailing" constant="24" id="c05-lbltrail"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                         <connections>

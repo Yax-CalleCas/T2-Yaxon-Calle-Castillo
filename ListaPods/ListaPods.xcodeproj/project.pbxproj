@@ -14,6 +14,7 @@
 		C095A7FAB3873B5A240155C8 /* Pods_ListaPods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4F7C166484CBAF7D545C96 /* Pods_ListaPods.framework */; };
 		E4CB5490ED34EE23EC4DAD19 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D65890C704D989849BEAF710 /* SceneDelegate.swift */; };
 		F2205ED892C00616CAC0141E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D98CC6FF0CA2A2C0D3F5ECD /* ViewController.swift */; };
+		A1B2C3D4E5F60011223344AA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,6 +28,7 @@
 		CE4F7C166484CBAF7D545C96 /* Pods_ListaPods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ListaPods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D65890C704D989849BEAF710 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		DF0DA94C536DDEDD785E396C /* Pods-ListaPods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ListaPods.release.xcconfig"; path = "Target Support Files/Pods-ListaPods/Pods-ListaPods.release.xcconfig"; sourceTree = "<group>"; };
+		A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,6 +74,7 @@
 			children = (
 				0E25C777307B96A6ABE9ECFF /* AppDelegate.swift */,
 				30AE200C97CFE2C30D143432 /* Assets.xcassets */,
+				A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */,
 				4291C8D3A0C8B8C1B6AA81ED /* MyTableViewCell.swift */,
 				D65890C704D989849BEAF710 /* SceneDelegate.swift */,
 				8D98CC6FF0CA2A2C0D3F5ECD /* ViewController.swift */,
@@ -152,6 +155,7 @@
 			files = (
 				140A8924F9F8078BC555828B /* Assets.xcassets in Resources */,
 				2F0C9865B06BCF34C445E8C4 /* Main.storyboard in Resources */,
+				A1B2C3D4E5F60011223344AA /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -361,7 +365,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = cibertec.com.ListaPods;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ListaPods;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
@@ -380,7 +384,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = cibertec.com.ListaPods;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ListaPods;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
