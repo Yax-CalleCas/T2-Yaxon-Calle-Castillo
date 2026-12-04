@@ -1,0 +1,21 @@
+platform :ios, '15.0'
+
+target 'ListaPods' do
+  use_frameworks!
+
+  pod 'Alamofire', '~> 5.12'
+  pod 'AlamofireImage', '~> 4.4'
+  pod 'FirebaseCore', '~> 12.19'
+  pod 'FirebaseAuth', '~> 12.19'
+  pod 'FirebaseAnalytics', '~> 12.19'
+  pod 'FirebaseFirestore', '~> 12.19'
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+      config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+    end
+  end
+end
