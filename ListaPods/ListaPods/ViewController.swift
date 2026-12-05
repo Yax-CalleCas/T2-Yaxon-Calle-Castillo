@@ -1,9 +1,8 @@
+
 //
 //  ViewController.swift
 //  ListaPods
-//
-//  Pregunta 1 - Lista con fotos usando Alamofire y AlamofireImage.
-//
+
 
 import UIKit
 import Alamofire
@@ -16,11 +15,11 @@ class ViewController: UIViewController {
     /// Mock propio: 5 ítems con nombre y URL https de imagen real.
     /// La clave de la foto es "image".
     private let mockLocal: [[String: Any]] = [
-        ["nombre": "Laptop",    "image": "https://picsum.photos/seed/laptop/400/400"],
-        ["nombre": "Celular",   "image": "https://picsum.photos/seed/celular/400/400"],
-        ["nombre": "Audífonos", "image": "https://picsum.photos/seed/audifonos/400/400"],
-        ["nombre": "Reloj",     "image": "https://picsum.photos/seed/reloj/400/400"],
-        ["nombre": "Cámara",    "image": "https://picsum.photos/seed/camara/400/400"]
+        ["nombre": "Laptop",    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hyI2Q6RYaAc_1Lrx3volSSKEQn1x0REolTMuecBxfg&s=10"],
+        ["nombre": "Celular",   "image": "https://carsaperupoc.vtexassets.com/arquivos/ids/192438-800-800?v=639177469491100000&width=800&height=800&aspect=true"],
+        ["nombre": "Audífonos", "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcOV-LKjYu28XtCsHOPPCGykrk0yrOvLTckLqx93aRwlsqaZ4BS4GolEA&s=10"],
+        ["nombre": "Reloj",     "image": "https://media.falabella.com/falabellaPE/80146810_01/w=1200,h=1200,fit=pad"],
+        ["nombre": "Cámara",    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYKV9pWOToZqF7yY17JlTg0gerjzAdj3I1WDB1uIRJ5Tr4aiGDuHPUE0&s=10"]
     ]
 
     private var listaData: [[String: Any]] = []
@@ -38,7 +37,8 @@ class ViewController: UIViewController {
         getJSONData()
     }
 
-    /// Petición con AF.request. Si el servicio no responde, se conserva el mock.
+    /// Petición con AF.request. El mock es la fuente de datos de la lista;
+    /// si la petición falla se mantiene igual y la lista sigue funcionando.
     func getJSONData() {
 
         let url = "https://picsum.photos/v2/list?limit=5"
@@ -47,17 +47,8 @@ class ViewController: UIViewController {
             guard let self = self else { return }
 
             switch response.result {
-            case .success(let value):
-                if let data = value as? [[String: Any]], !data.isEmpty {
-                    self.listaData = self.mockLocal.enumerated().map { index, item in
-                        let foto = index < data.count ? data[index] : [:]
-                        let id = foto["id"] as? String ?? "10"
-                        let imagen = "https://picsum.photos/id/\(id)/400/400"
-                        return ["nombre": item["nombre"] as? String ?? "Foto", "image": imagen]
-                    }
-                } else {
-                    self.listaData = self.mockLocal
-                }
+            case .success:
+                self.listaData = self.mockLocal
             case .failure(let error):
                 print("Ocurrió un error \(error.localizedDescription)")
                 self.listaData = self.mockLocal
