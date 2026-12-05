@@ -1,9 +1,3 @@
-
-//
-//  ViewController.swift
-//  ListaPods
-
-
 import UIKit
 import Alamofire
 import AlamofireImage
@@ -12,8 +6,6 @@ class ViewController: UIViewController {
 
     @IBOutlet weak var myTableView: UITableView!
 
-    /// Mock propio: 5 ítems con nombre y URL https de imagen real.
-    /// La clave de la foto es "image".
     private let mockLocal: [[String: Any]] = [
         ["nombre": "Laptop",    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hyI2Q6RYaAc_1Lrx3volSSKEQn1x0REolTMuecBxfg&s=10"],
         ["nombre": "Celular",   "image": "https://carsaperupoc.vtexassets.com/arquivos/ids/192438-800-800?v=639177469491100000&width=800&height=800&aspect=true"],
@@ -37,13 +29,10 @@ class ViewController: UIViewController {
         getJSONData()
     }
 
-    /// Petición con AF.request. El mock es la fuente de datos de la lista;
-    /// si la petición falla se mantiene igual y la lista sigue funcionando.
     func getJSONData() {
-
         let url = "https://picsum.photos/v2/list?limit=5"
 
-        AF.request(url).responseJSON { [weak self] response in
+        AF.request(url).responseData { [weak self] response in
             guard let self = self else { return }
 
             switch response.result {
@@ -59,8 +48,6 @@ class ViewController: UIViewController {
     }
 }
 
-// MARK: - UITableViewDataSource / UITableViewDelegate
-
 extension ViewController: UITableViewDataSource, UITableViewDelegate {
 
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
@@ -74,7 +61,6 @@ extension ViewController: UITableViewDataSource, UITableViewDelegate {
 
         cell.myLabel.text = item["nombre"] as? String
 
-        // Foto con af.setImage(withURL:)
         if let urlImage = item["image"] as? String, let url = URL(string: urlImage) {
             cell.myImage.af.setImage(withURL: url)
         }

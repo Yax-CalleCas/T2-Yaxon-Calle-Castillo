@@ -39,7 +39,7 @@ class LoginViewController: UIViewController {
         gradiente.frame = view.bounds
     }
 
-    // MARK: - Estilo
+    // - Estilo
 
     private func configurarEstilo() {
         view.tintColor = colorPrimario
@@ -113,7 +113,7 @@ class LoginViewController: UIViewController {
         campo.layer.borderWidth = 1
     }
 
-    // MARK: - Acciones
+    // Acciones
 
     @IBAction func ingresar(_ sender: UIButton) {
         view.endEditing(true)
@@ -155,7 +155,7 @@ class LoginViewController: UIViewController {
         view.endEditing(true)
     }
 
-    // MARK: - Navegación
+    //Navegación
 
     private func mostrarError(_ mensaje: String, en campo: UITextField) {
         campo.layer.borderColor = colorError.cgColor

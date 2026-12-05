@@ -8,7 +8,7 @@ class TareasViewController: UIViewController {
 
     private var tareas: [NSManagedObject] = []
 
-    // MARK: - Paleta
+    // Paleta
 
     private let colorPrimario = UIColor(red: 0.23, green: 0.36, blue: 0.86, alpha: 1)
     private let colorTexto = UIColor(red: 0.12, green: 0.16, blue: 0.33, alpha: 1)
@@ -27,13 +27,13 @@ class TareasViewController: UIViewController {
         return label
     }()
 
-    // MARK: - Contexto
+    // - Contexto
 
     private var contexto: NSManagedObjectContext {
         (UIApplication.shared.delegate as! AppDelegate).persistentContainer.viewContext
     }
 
-    // MARK: - Ciclo de vida
+    // - Ciclo de vida
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -55,7 +55,7 @@ class TareasViewController: UIViewController {
         gradiente.frame = view.bounds
     }
 
-    // MARK: - Estilo
+    // - Estilo
 
     private func configurarEstilo() {
         view.tintColor = colorPrimario
@@ -98,7 +98,7 @@ class TareasViewController: UIViewController {
         ])
     }
 
-    // MARK: - Datos
+    // - Datos
 
     func recargar() {
         tareas = (try? TaskCRUD.read(context: contexto)) ?? []
@@ -111,7 +111,7 @@ class TareasViewController: UIViewController {
         title = tareas.isEmpty ? "Tareas" : "Tareas (\(tareas.count))"
     }
 
-    // MARK: - Acciones
+    //  - Acciones
 
     @IBAction func agregar(_ sender: UIBarButtonItem) {
         let alerta = UIAlertController(title: "Nueva Tarea",
@@ -214,7 +214,7 @@ class TareasViewController: UIViewController {
     }
 }
 
-// MARK: - UITableViewDataSource / UITableViewDelegate
+//  UITableViewDataSource / UITableViewDelegate
 
 extension TareasViewController: UITableViewDataSource, UITableViewDelegate {
 
