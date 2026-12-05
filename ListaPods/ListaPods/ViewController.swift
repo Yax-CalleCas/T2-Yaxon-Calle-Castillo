@@ -49,11 +49,11 @@ class ViewController: UIViewController {
             switch response.result {
             case .success(let value):
                 if let data = value as? [[String: Any]], !data.isEmpty {
-                    self.listaData = data.map { item in
-                        let autor = item["author"] as? String ?? "Foto"
-                        let id = item["id"] as? String ?? "10"
+                    self.listaData = self.mockLocal.enumerated().map { index, item in
+                        let foto = index < data.count ? data[index] : [:]
+                        let id = foto["id"] as? String ?? "10"
                         let imagen = "https://picsum.photos/id/\(id)/400/400"
-                        return ["nombre": autor, "image": imagen]
+                        return ["nombre": item["nombre"] as? String ?? "Foto", "image": imagen]
                     }
                 } else {
                     self.listaData = self.mockLocal
