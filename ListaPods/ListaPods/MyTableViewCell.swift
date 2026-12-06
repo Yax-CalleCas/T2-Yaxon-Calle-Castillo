@@ -1,10 +1,7 @@
 //
 //  MyTableViewCell.swift
 //  ListaPods
-//
-//  Celda con miniatura a la izquierda y nombre a la derecha.
-//  Separación horizontal 24 (constraint en el storyboard).
-//
+
 
 import UIKit
 

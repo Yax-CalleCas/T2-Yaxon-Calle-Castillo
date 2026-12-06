@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 90;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -11,10 +11,10 @@
 		2F0C9865B06BCF34C445E8C4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 43170E493554FDFD977454A2 /* Main.storyboard */; };
 		330C250057984F69BDA917E4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E25C777307B96A6ABE9ECFF /* AppDelegate.swift */; };
 		71CC68DD57D1918649C77EDC /* MyTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4291C8D3A0C8B8C1B6AA81ED /* MyTableViewCell.swift */; };
+		A1B2C3D4E5F60011223344AA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */; };
 		C095A7FAB3873B5A240155C8 /* Pods_ListaPods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4F7C166484CBAF7D545C96 /* Pods_ListaPods.framework */; };
 		E4CB5490ED34EE23EC4DAD19 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D65890C704D989849BEAF710 /* SceneDelegate.swift */; };
 		F2205ED892C00616CAC0141E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D98CC6FF0CA2A2C0D3F5ECD /* ViewController.swift */; };
-		A1B2C3D4E5F60011223344AA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,21 +24,19 @@
 		4291C8D3A0C8B8C1B6AA81ED /* MyTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTableViewCell.swift; sourceTree = "<group>"; };
 		4844A493B90FE10C5CFD5036 /* Pods-ListaPods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ListaPods.debug.xcconfig"; path = "Target Support Files/Pods-ListaPods/Pods-ListaPods.debug.xcconfig"; sourceTree = "<group>"; };
 		8D98CC6FF0CA2A2C0D3F5ECD /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		C91E7704B6F4C26C940C1395 /* ListaPods.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ListaPods.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		C91E7704B6F4C26C940C1395 /* ListaPods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ListaPods.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE4F7C166484CBAF7D545C96 /* Pods_ListaPods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ListaPods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D65890C704D989849BEAF710 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		DF0DA94C536DDEDD785E396C /* Pods-ListaPods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ListaPods.release.xcconfig"; path = "Target Support Files/Pods-ListaPods/Pods-ListaPods.release.xcconfig"; sourceTree = "<group>"; };
-		A1B2C3D4E5F60011223344BB /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A6A1F887F21A654D50DDE3BB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				C095A7FAB3873B5A240155C8 /* Pods_ListaPods.framework in Frameworks */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -65,7 +63,6 @@
 				4844A493B90FE10C5CFD5036 /* Pods-ListaPods.debug.xcconfig */,
 				DF0DA94C536DDEDD785E396C /* Pods-ListaPods.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -92,6 +89,7 @@
 				78A99AAAA9BB50A50318A92C /* Frameworks */,
 			);
 			sourceTree = "<group>";
+			usesTabs = 0;
 		};
 /* End PBXGroup section */
 
@@ -108,8 +106,6 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			name = ListaPods;
 			productName = ListaPods;
 			productReference = C91E7704B6F4C26C940C1395 /* ListaPods.app */;
@@ -122,7 +118,7 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2630;
 				TargetAttributes = {
 					3CBFB198D249763DC346C378 = {
 						ProvisioningStyle = Automatic;
@@ -138,7 +134,7 @@
 			);
 			mainGroup = B761A4AEFAA573C7172032C0;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 90;
 			productRefGroup = 95449A661BCAF22ED5B62C3E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -151,44 +147,41 @@
 /* Begin PBXResourcesBuildPhase section */
 		99134683FA579863D0C9F70C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				140A8924F9F8078BC555828B /* Assets.xcassets in Resources */,
 				2F0C9865B06BCF34C445E8C4 /* Main.storyboard in Resources */,
 				A1B2C3D4E5F60011223344AA /* GoogleService-Info.plist in Resources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
 		A21CE6C5CFD67D62522F43C5 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
 			inputPaths = (
 				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
 				"${PODS_ROOT}/Manifest.lock",
 			);
 			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
 			outputPaths = (
 				"$(DERIVED_FILE_DIR)/Pods-ListaPods-checkManifestLockResult.txt",
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			shellScript = (
+				"diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null",
+				"if [ $? != 0 ] ; then",
+				"    # print error to STDERR",
+				"    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2",
+				"    exit 1",
+				"fi",
+				"# This output is used by Xcode 'outputs' to avoid re-running this script phase.",
+				"echo \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"",
+				"",
+			);
 			showEnvVarsInLog = 0;
 		};
 		B93461309B28C4951ADFE15B /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-ListaPods/Pods-ListaPods-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
@@ -196,9 +189,11 @@
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-ListaPods/Pods-ListaPods-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ListaPods/Pods-ListaPods-frameworks.sh\"\n";
+			shellScript = (
+				"\"${PODS_ROOT}/Target Support Files/Pods-ListaPods/Pods-ListaPods-frameworks.sh\"",
+				"",
+			);
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -206,14 +201,12 @@
 /* Begin PBXSourcesBuildPhase section */
 		EAC8C30D9551A016A0FA864B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 				330C250057984F69BDA917E4 /* AppDelegate.swift in Sources */,
 				71CC68DD57D1918649C77EDC /* MyTableViewCell.swift in Sources */,
 				E4CB5490ED34EE23EC4DAD19 /* SceneDelegate.swift in Sources */,
 				F2205ED892C00616CAC0141E /* ViewController.swift in Sources */,
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
@@ -229,13 +222,13 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		26932738214B761D3A8018A9 /* Release */ = {
+		26932738214B761D3A8018A9 /* Release configuration for PBXProject "ListaPods" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -268,7 +261,7 @@
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -287,13 +280,13 @@
 			};
 			name = Release;
 		};
-		3D64690CE4DD8EE53A2ADE12 /* Debug */ = {
+		3D64690CE4DD8EE53A2ADE12 /* Debug configuration for PBXProject "ListaPods" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -326,7 +319,7 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
@@ -352,12 +345,14 @@
 			};
 			name = Debug;
 		};
-		8B2BBD43A6CE738C7404CB42 /* Debug */ = {
+		8B2BBD43A6CE738C7404CB42 /* Debug configuration for PBXNativeTarget "ListaPods" */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 4844A493B90FE10C5CFD5036 /* Pods-ListaPods.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ListaPods/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -365,18 +360,23 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ListaPods;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		9D214BEFDAA8A5DAE4A0AF82 /* Release */ = {
+		9D214BEFDAA8A5DAE4A0AF82 /* Release configuration for PBXNativeTarget "ListaPods" */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = DF0DA94C536DDEDD785E396C /* Pods-ListaPods.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ListaPods/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
@@ -384,8 +384,11 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = com.cibertec.ListaPods;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -396,19 +399,17 @@
 		1D24BA4693311CAE585184AD /* Build configuration list for PBXNativeTarget "ListaPods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8B2BBD43A6CE738C7404CB42 /* Debug */,
-				9D214BEFDAA8A5DAE4A0AF82 /* Release */,
+				8B2BBD43A6CE738C7404CB42 /* Debug configuration for PBXNativeTarget "ListaPods" */,
+				9D214BEFDAA8A5DAE4A0AF82 /* Release configuration for PBXNativeTarget "ListaPods" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 		E401DF8FC9B04A06F19792B0 /* Build configuration list for PBXProject "ListaPods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				3D64690CE4DD8EE53A2ADE12 /* Debug */,
-				26932738214B761D3A8018A9 /* Release */,
+				3D64690CE4DD8EE53A2ADE12 /* Debug configuration for PBXProject "ListaPods" */,
+				26932738214B761D3A8018A9 /* Release configuration for PBXProject "ListaPods" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
